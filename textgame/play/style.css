@@ -1,0 +1,23 @@
+pre.log {
+	background: #000000;
+	color: white;
+	padding: 10px;
+	overflow: hidden;
+	overflow-y: scroll;
+	height: 100vh;
+	font-size: 1.25em;
+	white-space: pre-wrap;
+	word-wrap: break-word;
+	cursor: text;
+	margin: 0 auto;
+	box-sizing: border-box;
+	max-width: 1000px;
+}
+
+body {
+	margin: 0;
+}
+
+html {
+	background: #171717;
+}
