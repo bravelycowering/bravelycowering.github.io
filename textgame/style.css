@@ -7,6 +7,7 @@ pre.log {
 	color: white;
 	padding: 10px;
 	overflow: hidden;
+	overflow-y: scroll;
 	height: 50vh;
 	font-size: 1.25em;
 	white-space: pre-wrap;

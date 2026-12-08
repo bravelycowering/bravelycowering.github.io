@@ -22,5 +22,17 @@ if $answer==eat cookie then "YOU WIN!"
 if $answer!=eat cookie then "YOU LOSE!"</textarea>
 		</div>
 		<script src="index.js"></script>
+		<script>
+			let gameeditor = document.getElementById("editor")
+
+			function recompileGame(event) {
+				newgame("main", {
+					main: gameeditor.value
+				})
+			}
+
+			gameeditor.addEventListener("change", recompileGame)
+			recompileGame()
+		</script>
 	</body>
 </html>

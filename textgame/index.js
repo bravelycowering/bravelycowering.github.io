@@ -366,14 +366,3 @@ function newgame(entrypoint, sources={}) {
 	style()
 	run(0)
 }
-
-let gameeditor = document.getElementById("editor")
-
-function recompileGame(event) {
-	newgame("main", {
-		main: gameeditor.value
-	})
-}
-
-gameeditor.addEventListener("change", recompileGame)
-recompileGame()
